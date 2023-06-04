@@ -14,15 +14,15 @@
 ## 5.模块说明
 ### 5.1 sentinel-flow : 限流模块测试
 #### 5.1.1 <font color="red">简单流控模式</font>
-1. 请看 `SentinelFlowQPSController` 和 `SentinelFlowThreadController`
+1. 请看 `SentinelFlowQPSController` 和 `SentinelFlowThreadController`* 
 > 其中 '阈值类型=线程并发数' 的可以将值配置的小一点，然后开启两个浏览器窗口(无痕)进行测试
 2. 请看 /resources/sentinel-img/目录下的图片看下，比较容易理解
 #### 5.1.2 <font color="red">关联流控模式</font>
 1. 请看 `SentinelFlowCorrelationPatternController`
-2. 请看 配置细节<br>![配置图片](sentinel-flow/src/main/resources/关联/关联资源限流.png)
+2. 请看 配置细节<br>![配置图片]()
 3. 如何测试？需要借助jmeter <br>
   <b><font color="green">i: 定义线程组</font></b>
- ![线程组](sentinel-flow/src/main/resources/关联/1-定义线程组.png)
+ ![线程组](https://www.yuque.com/qiuguan9/fz9wgg/fsnbs331qzuqt1oa)
    <b><font color="green">ii: 定义线程组</font></b>
  ![http请求](sentinel-flow/src/main/resources/关联/2-定义http请求.png)
    <b><font color="green">iii: 定义线程组</font></b>
