@@ -19,17 +19,17 @@
 2. 请看 /resources/sentinel-img/目录下的图片看下，比较容易理解
 #### 5.1.2 <font color="red">关联流控模式</font>
 1. 请看 `SentinelFlowCorrelationPatternController`
-2. 请看 配置细节<br>![配置图片]()
+2. 请看 配置细节<br>![关联资源限流.png](https://s2.loli.net/2023/06/05/WnYCOeAmEblGN3Z.png)
 3. 如何测试？需要借助jmeter <br>
   <b><font color="green">i: 定义线程组</font></b>
- ![线程组](https://www.yuque.com/qiuguan9/fz9wgg/fsnbs331qzuqt1oa)
+ ![1-定义线程组.png](https://s2.loli.net/2023/06/05/2uYVZgoAfLxB8nF.png)
    <b><font color="green">ii: 定义线程组</font></b>
- ![http请求](sentinel-flow/src/main/resources/关联/2-定义http请求.png)
+ ![2-定义http请求.png](https://s2.loli.net/2023/06/05/kiFmhOAa49VQo2C.png)
    <b><font color="green">iii: 定义线程组</font></b>
- ![结果树](sentinel-flow/src/main/resources/关联/3-定义结果树.png)
+ ![3-定义结果树.png](https://s2.loli.net/2023/06/05/PW4YcXNjCvO9xTp.png)
    <b><font color="green">iiii: 通过浏览器访问订单查询接口</font></b>
   > http://localhost:8085/get 可以看到被限流了。<br>
-  ![限流](sentinel-flow/src/main/resources/关联/4-限流.png)
+  ![4-限流.png](https://s2.loli.net/2023/06/05/ztGhswrBYdxbjSu.png)
 
 #### 5.1.3 <font color="red">链路流控模式</font>
 
