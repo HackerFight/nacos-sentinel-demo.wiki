@@ -45,7 +45,7 @@
            getUser
 ```
 3. 资源配置<br>
-![链路资源配置](sentinel-flow/src/main/resources/链路/1-链路模式资源配置.png) <br>
+![1-链路模式资源配置.png](https://s2.loli.net/2023/06/05/eqClnDxURQfakvi.png) <br>
 4. 浏览器分别访问 http://localhost:8085/order/test1 和 http://localhost:8085/order/test2, 发现无论访问哪个，规则都不生效，这是为什么？ <br>
 > 从1.6.3版本开始，Sentinel Web filter默认收敛所有URL的入口context,因此链路限流不生效。可以通过配置 `spring.cloud.sentinel.web-context-unify=false` 即可关闭收敛
 
